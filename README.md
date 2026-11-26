@@ -29,12 +29,6 @@ A single HTML page, CSS, and vanilla JavaScript. The bubble sheet is generated i
 
 Google Fonts provides DM Sans, DM Mono, Fraunces, and Cormorant Garamond. The pop recordings are served by [bubblespop.netlify.app](https://bubblespop.netlify.app/), so sound playback requires an internet connection. Browser audio may begin after the first user interaction.
 
-## Deploy with Vercel
-
-Import the repository into Vercel and deploy it as a static site. Because `index.html` is at the repository root, no framework preset, build command, or configuration file is needed. Vercel will serve it as the site homepage.
-
-You can also deploy from the Vercel CLI with `vercel` from the project folder.
-
 ## Security note
 
 The page uses a restrictive Content Security Policy. Its inline application script is authorized by a SHA-256 hash; if you change the inline JavaScript, update the matching hash in the CSP meta tag or the browser will block the app. External fonts and pop audio are limited to their respective hosts.
